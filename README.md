@@ -4,8 +4,6 @@
 
 - HTML & CSS
 
-- Tailwind CSS
-
 - Getting hands-on with JavaScript
 
 - Exploring responsive design and user-friendly interfaces
@@ -19,7 +17,7 @@
 - Contribute to open-source and collaborate with devs worldwide 
 
 🌱 What I'm up to :-
-- Working on mini-projects with Tailwind + JS
+- Working on mini-projects with JS
 - Sharing my progress through GitHub commits
 - Reading docs, breaking things, fixing them, and learning constantly
 
