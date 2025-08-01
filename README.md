@@ -1,4 +1,4 @@
-👋 Hey there! I’m a passionate Front-End Developer
+👋 Hey there! I’m a passionate Back-End Developer
 
 🚀 Tech Stack:-
 
